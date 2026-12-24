@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "exported_at": "fictional-before",
+  "items": [{"id": 10, "enabled": true}, {"id": 20, "enabled": false}],
+  "summary": {"count": 2}
+}
